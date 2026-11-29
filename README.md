@@ -2,8 +2,8 @@
 
 > A curated list of awesome resources for monitoring tools.
 
-* [awesome](https://github.com/sindresorhus/awesome) ⭐ 544,393 | 🐛 103 | 📅 2026-09-02
-* [awesome-awesomeness](https://github.com/bayandin/awesome-awesomeness) ⭐ 33,810 | 🐛 67 | 🌐 Ruby | 📅 2024-06-02
+* [awesome](https://github.com/sindresorhus/awesome) ⭐ 544,945 | 🐛 103 | 📅 2026-09-02
+* [awesome-awesomeness](https://github.com/bayandin/awesome-awesomeness) ⭐ 33,814 | 🐛 67 | 🌐 Ruby | 📅 2024-06-02
 
 ***
 
@@ -95,21 +95,21 @@ Tranditional Data Center Monitoring tools.
 
 ### Opserver
 
-* [Opserver github](https://github.com/opserver/Opserver) ⭐ 4,560 | 🐛 77 | 🌐 C# | 📅 2024-11-30 - Opserver written in C#.
+* [Opserver github](https://github.com/opserver/Opserver) ⭐ 4,559 | 🐛 77 | 🌐 C# | 📅 2024-11-30 - Opserver written in C#.
 * [Opserver](http://opserver.org/) - Stack Exchange's monitoring system.
 
 ### Netdata
 
 > netdata is a system for distributed real-time performance and health monitoring. It provides unparalleled insights, in real-time, of everything happening on the system it runs (including applications such as web and database servers), using modern interactive web dashboards.
 
-* [netdata github](https://github.com/firehol/netdata) ⭐ 81,681 | 🐛 493 | 🌐 Go | 📅 2026-11-28 - Netdata written in C.
+* [netdata github](https://github.com/firehol/netdata) ⭐ 81,693 | 🐛 486 | 🌐 Go | 📅 2026-11-29 - Netdata written in C.
 * [netdata](http://my-netdata.io/) - Get control of your servers. Simple. Effective. Awesome.
 
 ### HertzBeat
 
 > HertzBeat is an open-source, real-time monitoring system with custom-monitor and agentless. Support web service, database, os, middleware and more.
 
-* [HertzBeat github](https://github.com/dromara/hertzbeat) ⭐ 7,480 | 🐛 259 | 🌐 Java | 📅 2026-11-25 - HertzBeat github.
+* [HertzBeat github](https://github.com/dromara/hertzbeat) ⭐ 7,481 | 🐛 259 | 🌐 Java | 📅 2026-11-25 - HertzBeat github.
 * [HertzBeat](https://www.hertzbeat.com/) - The open-source, real-time monitoring system.
 
 ***
@@ -172,7 +172,7 @@ Monitoring tools based on nagios.
 
 ### Cabot
 
-* [cabot github](https://github.com/arachnys/cabot) ⭐ 5,671 | 🐛 166 | 🌐 JavaScript | 📅 2023-09-10 - Self-hosted, easily-deployable monitoring and alerts service.
+* [cabot github](https://github.com/arachnys/cabot) ⭐ 5,669 | 🐛 166 | 🌐 JavaScript | 📅 2023-09-10 - Self-hosted, easily-deployable monitoring and alerts service.
 
 ### Server Density
 
@@ -299,10 +299,10 @@ Monitoring tools based on nagios.
 
 #### Agent
 
-* [NSCP github](https://github.com/mickem/nscp) ⭐ 290 | 🐛 43 | 🌐 C++ | 📅 2026-11-28 - NSCP source code.
+* [NSCP github](https://github.com/mickem/nscp) ⭐ 290 | 🐛 42 | 🌐 C++ | 📅 2026-11-29 - NSCP source code.
 * [NRPE github](https://github.com/NagiosEnterprises/nrpe) ⭐ 274 | 🐛 52 | 🌐 C | 📅 2026-10-21 - Nagios Remote Plugin Executor for Linux.
 * [NCPA github](https://github.com/NagiosEnterprises/ncpa) ⭐ 206 | 🐛 206 | 🌐 Python | 📅 2026-11-25 - Nagios Cross Platform Agent.
-* [SNClient github](https://github.com/ConSol-Monitoring/snclient) ⭐ 77 | 🐛 17 | 🌐 Go | 📅 2026-11-28 - SNClient source code
+* [SNClient github](https://github.com/ConSol-Monitoring/snclient) ⭐ 77 | 🐛 17 | 🌐 Go | 📅 2026-11-29 - SNClient source code
 * [NRPE\_NT SF](https://sourceforge.net/projects/nrpent/) - Nagios Remote Plugin Executor for Windows.
 * [NSCP](http://nsclient.org/) - NSClient++.
 * [SNClient](https://omd.consol.de/docs/snclient/) - SNClient - Cross Platform Agent (Linux, Windows, OSX)
@@ -319,7 +319,7 @@ Monitoring tools based on nagios.
 #### Distributions
 
 * [gearman github](https://github.com/gearman/gearmand) ⭐ 764 | 🐛 39 | 🌐 C++ | 📅 2026-11-15 - Gearmand source code. A gearman job server written in C++.
-* [ConSol OMD git](https://github.com/consol-monitoring/omd) ⭐ 194 | 🐛 19 | 🌐 Shell | 📅 2026-11-27 - OMD source code.
+* [ConSol OMD git](https://github.com/consol-monitoring/omd) ⭐ 194 | 🐛 19 | 🌐 Shell | 📅 2026-11-29 - OMD source code.
 * [consol mod-gearman github](https://github.com/sni/mod_gearman) ⭐ 126 | 🐛 3 | 🌐 C | 📅 2026-11-19 - Mod-gearman source code. A gearman wroker written in C.
 * [NRDP github](https://github.com/NagiosEnterprises/nrdp) ⭐ 50 | 🐛 11 | 🌐 PHP | 📅 2026-08-14 - Nagios Remote Data Processor, as a replacement for NSCA.
 * [NSCA github](https://github.com/NagiosEnterprises/nsca) ⭐ 47 | 🐛 7 | 🌐 C | 📅 2024-08-01 - Nagios Service Check Acceptor, for nagios/naemon/icinga.
@@ -339,8 +339,8 @@ Monitoring tools based on nagios.
 
 * [icingaweb2 github](https://github.com/Icinga/icingaweb2) ⭐ 838 | 🐛 218 | 🌐 PHP | 📅 2026-11-27 - For Icinga.
 * [nagstamon github](https://github.com/HenriWahl/Nagstamon) ⭐ 469 | 🐛 135 | 🌐 Python | 📅 2026-11-24 - Nagstamon source code.
-* [consol thruk github](https://github.com/sni/Thruk) ⭐ 446 | 🐛 88 | 🌐 Perl | 📅 2026-11-28 - Thruk source code.
-* [nagdash github](https://github.com/lozzd/Nagdash) ⭐ 291 | 🐛 24 | 🌐 PHP | 📅 2020-04-17 - Dashboard interface for nagios.
+* [consol thruk github](https://github.com/sni/Thruk) ⭐ 446 | 🐛 88 | 🌐 Perl | 📅 2026-11-29 - Thruk source code.
+* [nagdash github](https://github.com/lozzd/Nagdash) ⭐ 290 | 🐛 24 | 🌐 PHP | 📅 2020-04-17 - Dashboard interface for nagios.
 * [nagvis github](https://github.com/NagVis/nagvis) ⭐ 122 | 🐛 74 | 🌐 PHP | 📅 2026-10-30 - Nagvis source code.
 * [mod-webui github](https://github.com/shinken-monitoring/mod-webui) ⭐ 79 | 🐛 25 | 🌐 JavaScript | 📅 2025-01-10 - For Shinken.
 * [op5 Ninja github](https://github.com/op5/ninja) ⭐ 31 | 🐛 11 | 🌐 PHP | 📅 2026-11-25 - Ninja source code.
@@ -369,7 +369,7 @@ Monitoring tools based on nagios.
 
 #### Metric Graphing
 
-* [Graphite web github](https://github.com/graphite-project/graphite-web) ⭐ 6,138 | 🐛 21 | 🌐 JavaScript | 📅 2026-11-16 - Graphite web.
+* [Graphite web github](https://github.com/graphite-project/graphite-web) ⭐ 6,139 | 🐛 21 | 🌐 JavaScript | 📅 2026-11-16 - Graphite web.
 * [Graphite carbon github ](https://github.com/graphite-project/carbon) ⭐ 1,529 | 🐛 10 | 🌐 Python | 📅 2026-11-16 - Graphite carbon.
 * [pnp4nagios github](https://github.com/lingej/pnp4nagios) ⭐ 154 | 🐛 37 | 🌐 PHP | 📅 2023-05-09 - Php4nagios source code.
 * [nagiosgraph](http://nagiosgraph.sourceforge.net/) - Create graphs and store data in rrdtool.
@@ -387,7 +387,7 @@ Monitoring tools based on nagios.
 
 #### Procedure
 
-* [dokuwiki github](https://github.com/splitbrain/dokuwiki) ⭐ 4,752 | 🐛 483 | 🌐 PHP | 📅 2026-11-24 - Dokuwiki source code.
+* [dokuwiki github](https://github.com/splitbrain/dokuwiki) ⭐ 4,752 | 🐛 469 | 🌐 PHP | 📅 2026-11-29 - Dokuwiki source code.
 * [dokuwiki](https://www.dokuwiki.org/dokuwiki/) - Dokuwiki.
 
 #### Business Process Intelligence
@@ -443,8 +443,8 @@ Traces, Metrics, Logs.
 
 Metrics
 
-* [telegraf github](https://github.com/influxdata/telegraf) ⭐ 17,924 | 🐛 431 | 🌐 Go | 📅 2026-11-27 - TICK stack, The plugin-driven server agent for collecting & reporting metrics.
-* [node-exporter github](https://github.com/prometheus/node_exporter) ⭐ 13,979 | 🐛 342 | 🌐 Go | 📅 2026-11-19 - Prometheus stack, Exporter for machine metrics.
+* [telegraf github](https://github.com/influxdata/telegraf) ⭐ 17,927 | 🐛 431 | 🌐 Go | 📅 2026-11-27 - TICK stack, The plugin-driven server agent for collecting & reporting metrics.
+* [node-exporter github](https://github.com/prometheus/node_exporter) ⭐ 13,983 | 🐛 342 | 🌐 Go | 📅 2026-11-19 - Prometheus stack, Exporter for machine metrics.
 * [falcon-plus github](https://github.com/open-falcon/falcon-plus) ⚠️ Archived - An open-source and enterprise-level monitoring system.
 * [collectd github](https://github.com/collectd/collectd) ⭐ 3,371 | 🐛 789 | 🌐 C | 📅 2026-10-27 - collectd written in C.
 * [tcollector github](https://github.com/OpenTSDB/tcollector) ⭐ 508 | 🐛 25 | 🌐 Python | 📅 2024-06-10 - Data collection framework for OpenTSDB
@@ -452,11 +452,11 @@ Metrics
 
 Logs
 
-* [promtail github](https://github.com/grafana/loki) ⭐ 29,279 | 🐛 1,075 | 🌐 Go | 📅 2026-11-28 - log agent for loki.
-* [logstash github](https://github.com/elastic/logstash) ⭐ 14,983 | 🐛 2,259 | 🌐 Java | 📅 2026-11-26 - Transport and process your logs, events, or other data, Elastic stack.
-* [fluent github](https://github.com/fluent/fluentd) ⭐ 13,627 | 🐛 134 | 🌐 Ruby | 📅 2026-11-27 - Fluentd is an open-source logging solution to unify data collection and consumption.
-* [beats github](https://github.com/elastic/beats) ⭐ 12,658 | 🐛 1,132 | 🌐 Go | 📅 2026-11-28 - Lightweight shippers for Elasticsearch & Logstash, Elastic stack.
-* [fluent-bit](https://github.com/fluent/fluent-bit) ⭐ 8,214 | 🐛 890 | 🌐 C | 📅 2026-11-28 - Fast and Lightweight Logs and Metrics processor for Linux, BSD, OSX and Windows.
+* [promtail github](https://github.com/grafana/loki) ⭐ 29,294 | 🐛 1,079 | 🌐 Go | 📅 2026-11-29 - log agent for loki.
+* [logstash github](https://github.com/elastic/logstash) ⭐ 14,984 | 🐛 2,259 | 🌐 Java | 📅 2026-11-29 - Transport and process your logs, events, or other data, Elastic stack.
+* [fluent github](https://github.com/fluent/fluentd) ⭐ 13,628 | 🐛 145 | 🌐 Ruby | 📅 2026-11-29 - Fluentd is an open-source logging solution to unify data collection and consumption.
+* [beats github](https://github.com/elastic/beats) ⭐ 12,658 | 🐛 1,133 | 🌐 Go | 📅 2026-11-29 - Lightweight shippers for Elasticsearch & Logstash, Elastic stack.
+* [fluent-bit](https://github.com/fluent/fluent-bit) ⭐ 8,218 | 🐛 889 | 🌐 C | 📅 2026-11-29 - Fast and Lightweight Logs and Metrics processor for Linux, BSD, OSX and Windows.
 
 Traces
 
@@ -470,10 +470,10 @@ Some all-in-one APM service provide backend service.
 
 Metrics
 
-* [prometheus github](https://github.com/prometheus/prometheus) ⭐ 67,937 | 🐛 1,184 | 🌐 Go | 📅 2026-11-28 - Prometheus stack.
-* [influxdata github](https://github.com/influxdata/influxdb) ⭐ 31,836 | 🐛 2,183 | 🌐 Rust | 📅 2026-11-25 - TICK stack.
-* [VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics/) ⭐ 18,236 | 🐛 786 | 🌐 Go | 📅 2026-11-27 - VictoriaMetrics stack.
-* [hertzbeat github](https://github.com/dromara/hertzbeat) ⭐ 7,480 | 🐛 259 | 🌐 Java | 📅 2026-11-25 - An open-source, real-time monitoring system with custom-monitor and agentless.
+* [prometheus github](https://github.com/prometheus/prometheus) ⭐ 68,034 | 🐛 1,194 | 🌐 Go | 📅 2026-11-29 - Prometheus stack.
+* [influxdata github](https://github.com/influxdata/influxdb) ⭐ 31,839 | 🐛 2,182 | 🌐 Rust | 📅 2026-11-25 - TICK stack.
+* [VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics/) ⭐ 18,245 | 🐛 788 | 🌐 Go | 📅 2026-11-29 - VictoriaMetrics stack.
+* [hertzbeat github](https://github.com/dromara/hertzbeat) ⭐ 7,481 | 🐛 259 | 🌐 Java | 📅 2026-11-25 - An open-source, real-time monitoring system with custom-monitor and agentless.
 * [OpenTSDB github](https://github.com/OpenTSDB/opentsdb) ⭐ 5,065 | 🐛 538 | 🌐 Java | 📅 2024-12-12 - OpenTSDB source code.
 * [kairosDB github](https://github.com/kairosdb/kairosdb) ⭐ 1,756 | 🐛 141 | 🌐 Java | 📅 2026-03-05 - KairosDB source code.
 * [influxdata](https://influxdata.com) - influxdb, written in go.
@@ -483,30 +483,30 @@ Metrics
 
 Logging
 
-* [elasticsearch github](https://github.com/elastic/elasticsearch) ⭐ 78,739 | 🐛 6,703 | 🌐 Java | 📅 2026-11-28 - Elastic stack.
-* [loki github](https://github.com/grafana/loki) ⭐ 29,279 | 🐛 1,075 | 🌐 Go | 📅 2026-11-28 - Loki: like Prometheus, but for logs.
+* [elasticsearch github](https://github.com/elastic/elasticsearch) ⭐ 78,827 | 🐛 6,727 | 🌐 Java | 📅 2026-11-29 - Elastic stack.
+* [loki github](https://github.com/grafana/loki) ⭐ 29,294 | 🐛 1,079 | 🌐 Go | 📅 2026-11-29 - Loki: like Prometheus, but for logs.
 * [elasticsearch](https://www.elastic.co/cn/products/elasticsearch) - Open Source, Distributed, RESTful Search Engine, written in java.
 
 Tracing
 
-* [tempo github](https://github.com/grafana/tempo) ⭐ 5,595 | 🐛 159 | 🌐 Go | 📅 2026-11-28 - Grafana Tempo is a high volume, minimal dependency distributed tracing backend.
+* [tempo github](https://github.com/grafana/tempo) ⭐ 5,600 | 🐛 160 | 🌐 Go | 📅 2026-11-29 - Grafana Tempo is a high volume, minimal dependency distributed tracing backend.
 * [javamelody github](https://github.com/javamelody/javamelody) ⭐ 3,042 | 🐛 41 | 🌐 Java | 📅 2026-10-10 - The source code.
 * [kamon github](https://github.com/kamon-io/Kamon) ⭐ 1,426 | 🐛 212 | 🌐 Scala | 📅 2026-09-03 - The source code.
 * [new relic github](https://github.com/newrelic) - New relic written in Ruby.
 
 ### Alerting
 
-* [grafana github](https://github.com/grafana/grafana) ⭐ 78,240 | 🐛 3,273 | 🌐 Go | 📅 2026-11-28 - Grafana alerting.
-* [alertmanager github](https://github.com/prometheus/alertmanager) ⭐ 8,714 | 🐛 430 | 🌐 Go | 📅 2026-11-27 - Prometheus stack, Prometheus Alertmanager, written in go.
-* [kapacitor github](https://github.com/influxdata/kapacitor) ⭐ 2,378 | 🐛 832 | 🌐 Go | 📅 2026-11-16 - TICK stack, written in go.
+* [grafana github](https://github.com/grafana/grafana) ⭐ 78,333 | 🐛 3,271 | 🌐 Go | 📅 2026-11-29 - Grafana alerting.
+* [alertmanager github](https://github.com/prometheus/alertmanager) ⭐ 8,718 | 🐛 431 | 🌐 Go | 📅 2026-11-27 - Prometheus stack, Prometheus Alertmanager, written in go.
+* [kapacitor github](https://github.com/influxdata/kapacitor) ⭐ 2,379 | 🐛 832 | 🌐 Go | 📅 2026-11-16 - TICK stack, written in go.
 * [x-pack](https://www.elastic.co/cn/products/x-pack) - Elastic stack.
 * [Bosun](http://bosun.org/) - Time Series Alerting Framework.
 * [Bosun github](https://github.com/bosun-monitor) - Bosun written in Go.
 
 ### Dashboard
 
-* [grafana github](https://github.com/grafana/grafana) ⭐ 78,240 | 🐛 3,273 | 🌐 Go | 📅 2026-11-28 - Grafana stack.
-* [kibana github](https://github.com/elastic/kibana) ⭐ 21,396 | 🐛 14,670 | 🌐 TypeScript | 📅 2026-11-28 - Elastic stack.
+* [grafana github](https://github.com/grafana/grafana) ⭐ 78,333 | 🐛 3,271 | 🌐 Go | 📅 2026-11-29 - Grafana stack.
+* [kibana github](https://github.com/elastic/kibana) ⭐ 21,400 | 🐛 14,671 | 🌐 TypeScript | 📅 2026-11-29 - Elastic stack.
 * [chronograf github](https://github.com/influxdata/chronograf) ⭐ 1,568 | 🐛 53 | 🌐 TypeScript | 📅 2026-11-25 - TICK stack.
 
 ***
@@ -524,7 +524,7 @@ OpenCensus and OpenTracing have merged to form OpenTelemetry.
 
 ### Zipkin
 
-* [zipkin github](https://github.com/openzipkin/zipkin) ⭐ 17,479 | 🐛 176 | 🌐 Java | 📅 2026-11-18 - A distributed tracing system.
+* [zipkin github](https://github.com/openzipkin/zipkin) ⭐ 17,482 | 🐛 176 | 🌐 Java | 📅 2026-11-18 - A distributed tracing system.
 
 ### Jaeger
 
@@ -533,19 +533,19 @@ OpenCensus and OpenTracing have merged to form OpenTelemetry.
 
 ### Sentry
 
-* [Sentry github](https://github.com/getsentry/sentry) ⭐ 45,894 | 🐛 2,301 | 🌐 Python | 📅 2026-11-28 - Sentry is cross-platform application monitoring, with a focus on error reporting.
+* [Sentry github](https://github.com/getsentry/sentry) ⭐ 45,902 | 🐛 2,299 | 🌐 Python | 📅 2026-11-29 - Sentry is cross-platform application monitoring, with a focus on error reporting.
 * [Sentry](https://sentry.io/welcome/) - Sentry provides open-source and hosted error monitoring that helps all software
   teams discover, triage, and prioritize errors in real-time.
 
 ### Pinpoint
 
-* [pinpoint github](https://github.com/pinpoint-apm/pinpoint) ⭐ 13,872 | 🐛 473 | 🌐 Java | 📅 2026-11-27 - APM, (Application Performance Management) tool for large-scale distributed systems.
+* [pinpoint github](https://github.com/pinpoint-apm/pinpoint) ⭐ 13,873 | 🐛 473 | 🌐 Java | 📅 2026-11-27 - APM, (Application Performance Management) tool for large-scale distributed systems.
 
 ### SkyWalking
 
 all-in-one
 
-* [skywalking github](https://github.com/apache/skywalking) ⭐ 25,033 | 🐛 36 | 🌐 Java | 📅 2026-11-27
+* [skywalking github](https://github.com/apache/skywalking) ⭐ 25,037 | 🐛 37 | 🌐 Java | 📅 2026-11-27
 * [skywalking](https://skywalking.apache.org/) - Application performance monitor tool for distributed systems, especially designed for microservices, cloud native and container-based (Kubernetes) architectures.
 
 ### Uptrace
@@ -597,4 +597,4 @@ all-in-one
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
